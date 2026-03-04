@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+    .fondo {
+        position: absolute;
+        left: 110px;
+        top: 15px;
+        z-index: 0;
+    }
+    .logomario {
+        position: absolute;
+        left: 110px;
+        top: 15px;
+        z-index: 3;
+    }
+    .hongo {
+        width: 300px;
+        position: absolute;
+        left: 410px;
+        top: 15px;
+        z-index: 2;
+    }
+    .personajes {
+        position: absolute;
+        left: 110px;
+        top: 15px;
+        z-index: 4;
+        animation-duration: 2s
+    }
+    h1  {
+        font-size: 300px;
+        position: absolute;
+        left: 210px;
+        top: 15px;
+        z-index: 1;
+    }
+</style>
+</head>
+<body>
+    <h1>Mario</h1>
+    <img src="imagen1.png" alt="" class="personajes animate__animated animate__bounce animate__delay-2s">
+    <img src="imagen2.webp" alt="" class="hongo">
+    <img src="imagen3.webp" alt="" class="logomario">
+    <img src="fondo.webp" alt="" class="fondo">
+</body>
+</html>
